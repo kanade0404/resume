@@ -28,8 +28,8 @@
 
 インターネット上のハンドルは「かなで」です。
 
-- [X](https://twitter.com/py_kanade0404) / [GitHub](https://github.com/kanade0404) / [はてなブログ](https://kana-kanade.hatenablog.com/)
-- [LAPRAS](https://lapras.com/public/XNYCJEI) / [Cosense（旧Scrapbox、ほぼ停止）](https://scrapbox.io/pykanade/)
+- [X](https://twitter.com/py_kanade0404)/[GitHub](https://github.com/kanade0404)/[はてなブログ](https://kana-kanade.hatenablog.com/)
+- [LAPRAS](https://lapras.com/public/XNYCJEI)/[Cosense（旧Scrapbox、ほぼ停止）](https://scrapbox.io/pykanade/)
 
 ## 経歴一覧
 
@@ -48,7 +48,7 @@
 - 効果指標は、PMと私で作りました。
   - 素材検索: 1日あたりの検索回数、動画制作時の素材調達時間
   - タグ付け: 台本・動画1本あたりのタグ付け時間
-- 使用技術: Claude（Sonnet / Haiku）、一部GPT-5.6 Luna / Python / DynamoDB / ベクトル検索 / Slack bot
+- 使用技術: Claude（Sonnet/Haiku）、一部GPT-5.6 Luna/Python/DynamoDB/ベクトル検索/Slack bot
 
 ##### 機能1 動画制作で使う素材の自然言語検索
 
@@ -150,11 +150,11 @@ PMに開発を任せる運用も試しましたが、中止しました。
   検討の結果、機能をそろえてからリリースする判断になりました。
 - マルチテナントのSaaSとして設計し、AWSのインフラはTerraformでコード化しました。
 - 使用技術
-  - サーバサイド: Node.js（TypeScript）/ Hono
-  - フロントエンド: Next.js / React / Storybook / Vitest / Playwright
-  - インフラ: AWS（ECS on Fargate、ALB、RDS、S3、Lambda、DynamoDB、Route 53、Athena）/ Terraform
+  - サーバサイド: Node.js（TypeScript）/Hono
+  - フロントエンド: Next.js/React/Storybook/Vitest/Playwright
+  - インフラ: AWS（ECS on Fargate、ALB、RDS、S3、Lambda、DynamoDB、Route 53、Athena）/Terraform
   - データベース: PostgreSQL
-  - そのほか: SendGrid / Sentry / Notion
+  - そのほか: SendGrid/Sentry/Notion
 - AIコーディングツールの変遷
   - 当初はGitHub CopilotとClineを使いました。
   - 2025年5月〜6月からは、Claude Code、Cursor、会社で使えたGitHub Copilotを使い、Devinも少し使いました。
@@ -190,16 +190,16 @@ PMに開発を任せる運用も試しましたが、中止しました。
   - 広告配信サーバで定期実行している、キャッシュ生成用のMySQLクエリが、フルスキャンになっていることに気づきました。
   - 原因はWHERE句でカラム側に関数を適用していたことでした。この書き方を修正しました。
 - 使用技術
-  - インフラ: AWS（EC2、RDS、S3）/ Akamai / Terraform / Airflow / Jenkins
-  - 言語: Go / Python / Node.js（TypeScript）
-  - データベース: MySQL / Athena
+  - インフラ: AWS（EC2、RDS、S3）/Akamai/Terraform/Airflow/Jenkins
+  - 言語: Go/Python/Node.js（TypeScript）
+  - データベース: MySQL/Athena
 
 ### フリーランス（2022年4月〜現在）
 
 取引先の企業名は伏せています。体制は案件ごとに異なります。
 2022年8月からは、ECサイトの案件と並行して株式会社Speeeに業務委託として参画しました（内容は株式会社Speeeの項に記載）。
 
-- 副業マッチングSaaSの機能追加（2022年4月から約3か月）: 先方のCTOと協働しました。Go / gqlgen / Next.js / Apollo Client
+- 副業マッチングSaaSの機能追加（2022年4月から約3か月）: 先方のCTOと協働しました。Go/gqlgen/Next.js/Apollo Client
 - Androidアプリのビルド基盤の構築（2022年4月から約3か月、上の案件と並行）: 単独でTerraformを使って構築しました。
 - 小売企業のECサイトの検索改善（上の案件の後、約3か月）: 単独で担当しました。Elasticsearchを調査し、TypeScript化とStorybook化を進めました。
 ### [株式会社ビットエー](https://bita.jp/)（2019年8月〜2022年4月）
@@ -217,23 +217,23 @@ SESとして顧客先に常駐した期間もあります。広告計測基盤�
   - メールなどの顧客情報は、仕様に沿ってSHA-256でハッシュ化して送信しました。
 - Core Web Vitalsの計測を私が実装しました。計測タグで計測し、私が構築した計測サーバへ送信する仕組みです。
   計測結果から競合と比較した現状のメトリクスを示し、クライアントのSEOコンサルティングにつなげました。
-- 使用技術: TypeScript / Node.js / Express / Next.js / React / Jest / Playwright / Puppeteer / Terraform
-  - Google Cloud: Cloud Run / App Engine / Pub/Sub / Cloud Tasks / Dataflow / Cloud SQL / BigQuery
-- 在籍期間全体では、ほかにPHP / Laravel / Vue.js / Azure / PostgreSQL / MySQLも使いました。
+- 使用技術: TypeScript/Node.js/Express/Next.js/React/Jest/Playwright/Puppeteer/Terraform
+  - Google Cloud: Cloud Run/App Engine/Pub/Sub/Cloud Tasks/Dataflow/Cloud SQL/BigQuery
+- 在籍期間全体では、ほかにPHP/Laravel/Vue.js/Azure/PostgreSQL/MySQLも使いました。
 
 #### AI/VRを活用した不動産仲介プラットフォームのPoC
 
 途中から参画しました。Laravel＋Vue.js＋Azureの構成です。
 体制は計5名（ビットエーのエンジニア2名、PjMに近い立場で一部関与する1名、先方2名）でした。
 Laravelのモデルに処理が密結合し、テストがほぼ無い状態でした。
-そこでpresentation / application / domain / infrastructureにレイヤーを分け、interfaceを使う形にしました。
+そこでpresentation/application/domain/infrastructureにレイヤーを分け、interfaceを使う形にしました。
 あわせて、PHPUnitとJestでテストを導入しました。
 
 ### [株式会社スタッフサービス](https://www.staffservice-engineering.jp/)（2018年7月〜2019年7月）
 
 エンジニアリング事業本部に所属しました。
 
-- 衛星画像の分析支援Webアプリ（2018年10月〜2019年7月）: Java 8 / Spring Boot / AngularJS（1.x）
+- 衛星画像の分析支援Webアプリ（2018年10月〜2019年7月）: Java 8/Spring Boot/AngularJS（1.x）
   - 不要な処理を削り、画面表示時間を10秒から2秒に短縮しました。
   - 社内の総合試験でテストケース外のシナリオを洗い出し、重大なバグを報告しました。
 - 製薬開発支援Windowsアプリ（2018年7月〜9月）: C#
@@ -243,7 +243,7 @@ Laravelのモデルに処理が密結合し、テストがほぼ無い状態で�
 
 - 太陽光発電モニタリングWebアプリの実装を担当しました。体制は3名（先輩2名と私）でした。
 - グラフとCO2削減量の表示機能を、期日どおりにリリースしました。
-- 使用技術: C# / ASP.NET MVC / PostgreSQL / IIS / AngularJS（1.x）
+- 使用技術: C#/ASP.NET MVC/PostgreSQL/IIS/AngularJS（1.x）
 
 ## 個人開発
 
