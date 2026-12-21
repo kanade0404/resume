@@ -103,10 +103,10 @@
 
 ## 技術
 
-- LLM: Claude（Sonnet / Haiku）、一部GPT-5.6 Luna / ベクトル検索 / 評価セット（人手タグとの比較）
-- 言語: Go / Python / TypeScript（Node.js）（過去にC# / Java / PHPの使用経験あり）
+- LLM: Claude（Sonnet/Haiku）、一部GPT-5.6 Luna/ベクトル検索/評価セット（人手タグとの比較）
+- 言語: Go/Python/TypeScript（Node.js）（過去にC#/Java/PHPの使用経験あり）
 - サーバサイドのフレームワーク: Hono
-- クラウド: AWS / Google Cloud
-- IaC・CI: Terraform / GitHub Actions
-- データベース: MySQL / PostgreSQL / BigQuery / Athena / DynamoDB
-- AI開発ツール: Claude Code / Codex / Devin / CodeRabbit
+- クラウド: AWS/Google Cloud
+- IaC・CI: Terraform/GitHub Actions
+- データベース: MySQL/PostgreSQL/BigQuery/Athena/DynamoDB
+- AI開発ツール: Claude Code/Codex/Devin/CodeRabbit

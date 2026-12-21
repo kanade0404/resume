@@ -1,6 +1,6 @@
 # 経歴書アップデート計画（2026-07）
 
-detail.md / README.mdを棚卸しした結果、直近の実績が反映されていない箇所と補強すべき点を整理する。
+detail.md/README.mdを棚卸しした結果、直近の実績が反映されていない箇所と補強すべき点を整理する。
 
 ## 現状のギャップ
 
@@ -9,7 +9,7 @@ detail.md / README.mdを棚卸しした結果、直近の実績が反映され�
 detail.mdのサマリーには「LLM/AI Agent活用を主戦場」とあるが、本文に具体的なプロジェクト記述がない。以下を追記する。
 
 - **AI Coding Tool の全社的な普及活動**
-  - Claude Code / Codex / Devinの選定・導入・布教
+  - Claude Code/Codex/Devinの選定・導入・布教
   - 事業部のBizメンバー向けAIリテラシー向上の取り組み
   - プラグイン開発、業務改善相談の受け付け
   - 事業部向けClaude Code利用計測基盤の開発
@@ -19,7 +19,7 @@ detail.mdのサマリーには「LLM/AI Agent活用を主戦場」とあるが�
   - 継続的なリリース頻度と障害ゼロは、ハーネスの有効性を示す検証結果として添える（対象期間・対象プロダクト・リリースの定義・障害ゼロの観測範囲を明記）
   - 所属先での実績と個人開発を分けて記述する
 
-なお、detail.mdの既存記述は「Claude Code / Cursor / Devin」、直近の活動は「Claude Code / Codex / Devin」とツール名が異なる。時期による使い分け（Cursorは過去利用）が分かる形で表記を整合させる。
+なお、detail.mdの既存記述は「Claude Code/Cursor/Devin」、直近の活動は「Claude Code/Codex/Devin」とツール名が異なる。時期による使い分け（Cursorは過去利用）が分かる形で表記を整合させる。
 
 ### 2. 広告調査SaaSの現況更新
 
